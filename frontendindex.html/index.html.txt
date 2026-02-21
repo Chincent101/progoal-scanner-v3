@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ProGoal Scanner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>⚽ ProGoal Scanner</h1>
+    <div id="status">Updating...</div>
+</header>
+
+<section>
+    <h2>🔥 Daily Strong Picks</h2>
+    <div id="dailyContainer"></div>
+</section>
+
+<section>
+    <h2>🎯 Jackpot Builder</h2>
+    <select id="pickCount">
+        <option value="20">20 Picks</option>
+        <option value="30">30 Picks</option>
+        <option value="40">40 Picks</option>
+    </select>
+    <select id="period">
+        <option value="today">Today</option>
+        <option value="7days">7 Days</option>
+        <option value="14days">14 Days</option>
+    </select>
+    <button onclick="generateJackpot()">Generate Jackpot</button>
+    <div id="jackpotContainer"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

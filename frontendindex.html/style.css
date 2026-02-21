@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background: #0b1220;
+    color: white;
+    padding: 15px;
+}
+
+header {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card {
+    background: #121a2b;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.confidence-high { border-left: 5px solid #00ff9c; }
+.confidence-mid { border-left: 5px solid #facc15; }
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
